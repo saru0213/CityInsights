@@ -1,4 +1,4 @@
-# 🌍 City Information Finder
+# 🌍 CityInsights
 
 An intelligent web application that automatically detects your location and provides comprehensive information about cities in any state or country using AI technology.
 
@@ -292,7 +292,7 @@ We welcome contributions! Please follow these steps:
 - Validate ARIA labels
 
 ### Getting Help
-- 📧 Email: nikhilkandhare22@gmail.com
+- 📧 Email: saraswati13122002@gmail.com
 
 ## 📄 License
 
@@ -314,6 +314,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ by [Nikhil ](https://github.com/1900690105)**
+**Made with ❤️ by [Saraswati & Nikhil ](https://github.com/saru0213)**
 
 ⭐ Star this repo if you found it helpful!
